@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.env/
+ass3/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets & frames
+UCF101/
+frames/
+train/
+test/
+
+# Model weights (optional)
+*.pth
+
+# OS
+.DS_Store
+Thumbs.db
+
+train/
+test/
+
+train.csv
+test.csv
+val.csv
